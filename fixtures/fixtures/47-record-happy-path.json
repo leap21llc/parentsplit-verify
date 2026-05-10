@@ -1,0 +1,1055 @@
+{
+  "manifest": {
+    "version": "parentsplit-provenance-v1",
+    "workspaceId": "DEMO01",
+    "dateRange": {
+      "from": "2024-01-01",
+      "to": "2024-02-16"
+    },
+    "recordCount": 47,
+    "hashChain": [
+      "efe96b16492d3049da9ed830f692096079216f734bf74c326ddb442ab8b82ee3",
+      "0652e31f48dab76c14e0a0a9bd901732af8b2b9729025e0d00b0e35e57248e56",
+      "c0dde4f5acfaa9d346fb952633b787b0311ee4ae267ec324ab82a9df1ceaf0b1",
+      "55a4f5bec535a36ceea1b4e9cdaa9130f8ba88b710ad23f4e2998060693eb89c",
+      "5067f11054a9a080d7f4b6f5c10d311d803b074a4b452b987382d8a4a0c3819c",
+      "c42313706e0647a37df5bc361563cb08bcc594a7d06470389a1fe3360892aae3",
+      "ad7a89fc6aa1e71472c9a3e92c85f5c2b906854a5ddacac790446caec1b50e5a",
+      "657ba6d81e9ca4cf1df26c44fea957c70fe47535d8db5f72a1e38d3390304fe5",
+      "51e357a1284c3a60e9c93e54a64916e90235e1438c5cc0325c7baed395275e15",
+      "5cf3e7f54bd665bb50d58cd868ceecb5797efaa972caa3afcc36301015720998",
+      "b98e6e10517f641790c17f54496e4057b2456a51798d26abb66d68073756494f",
+      "75516f46622706ce8922b02a828a5589da5371188da6f56e6cd2e692b36623a8",
+      "9b83593fd775ccbd3003d8963bb8854ff58b75a3994c833be63985d73fbbc73a",
+      "8e8286f96298f505eab9769b2a64966f7b5e6782766d9f6bd7f7ac6187a1af95",
+      "66cd72d04821e4a389548de3f0ba3d0c0a843c4b52ac05d2b048b8125f33ad9c",
+      "c948e82f213a077d8e82fd00161968e8431e46f7f6b2a4e32472038b8bdba7ee",
+      "466363e4faa3fe3ba5d3e63313379c0e2b28cf1cdad6b14da788f42b47003920",
+      "692be580b4483a0c460fab0133ec13866e6d1c5a03cd5d61f903c6aec746cba4",
+      "f88fb9a9b0435ca3c5a077d688b06222a09b578e9b32d374644cea3ad0798e8a",
+      "e9ac59cf17a7b7f22bf79c9f8e82e1a658e120e3acc336325489ccd04b9e634a",
+      "9955f526c04e6d63d2cc6ccfddc3014e5c3ea056df8827bf62091c3331954292",
+      "c450aefeccc0143c539836405a8e9706d3592d96a723e89bd02f6bce3e4f876c",
+      "7a19d15f25144633e60d92aa9238cda18da8708580218b8cfd1fb2f5741a8427",
+      "e1fa920e31dbb4caec8891a98bc5887fae3fe55919253bd25b2649f64a4a1b5d",
+      "de2605e929b72ccddaf22d4c69057a0d8e8684ce6f2756be9fc7cda01f10e1c8",
+      "f4bc4bf9c6fde93a03205457a9773dbc23696a7f86ab6460dc291b59d75416fe",
+      "56731e9cef06e01bd76fcafc71b943f7e66fbd10a5d24f6617e4e4ed64b1f009",
+      "43df00d6721285811dbd5024ace9d42bce68ef8267883d5fd57224baeec11c61",
+      "eedf6065f426a770227118711b7dff2c05b7646c2c0fe7e0bce1ce74bc5fa1ac",
+      "fcef57134315929cd529734300dbc52296c808c461def66e0062e3a6db31840c",
+      "51468e34ce4d4f0ed2a7c10c31adf012d3e8575fe7ee8f28aa6d8ba5e4039137",
+      "0f52359512059265c1b258112e98c908a4bb028d53e10afd77c51c18d0f49028",
+      "a6b6dbf4121898888886e58ab6713dc3541568c71167c63a9e95187467f59b4b",
+      "ed99b7a71a28c1a7bd5f6017978dd9fa9f3f309a3e8926cb17008a0cb9bce6da",
+      "322676ea922737d239f2ee364b99d21cfc54ff09cd6ba8df051bd3f34e8b4292",
+      "a0e894fea048893253c9a2d9dfa4cda8615564be2d0a26e54cc66482396eb985",
+      "cbf85766c475a8291070ec1b8c432d7e7b74672ef12480f291fa6ae1e7c1a844",
+      "cb26ca789c4192ee73d467559dd7687eee8ed07bec1143dba4ef344f1fbe2d2b",
+      "b84bb0bad4fb2dc19e3db705f3ea4ffa56dc6a0a222e442296c369ea031f7613",
+      "71d7acc10697b10bfb08dd023ae13e3d43104db2d0847709bb14ac44bc66ffe4",
+      "91a5716183e2ac74a6ece1f0a55bdbbbe457f0ded77764d505653e547b6e2058",
+      "5912ba29796a9e5dd03f9a4e4433c73fa804330b4f6e4a2537d24d3ed564d1f2",
+      "8ad248c7404f8986a69c55ac0031d268642f422f7ea20392d776276b144d7d53",
+      "96e126301f5dfaa2055d863df6f2cf2cc4d373a26f82ac6275eabaa1f55944f8",
+      "dd1985de830ae66c07267aba00c5944cd39e7eb1ad13288300f8fea706073deb",
+      "767d461e9ffefc385f4988b41f9a4ef9557d1332d3d70836baf0c1b7854dec95",
+      "44875d2bdb6d7088ff503a70bf40482b01b7f2906d9bf2b341816686be93115c"
+    ],
+    "exportNonce": "787cd708525f64974ee8041c5ec20edc6682d2dd921a54aa",
+    "exportedAt": "2026-05-10T14:40:04.787Z",
+    "signedAt": "2026-05-10T14:40:04.787Z",
+    "manifestPublicKey": "4uIGZVbRa7CRbT3NiYKMDfHEYTqfxTMLzBuBC9MYbpQ=",
+    "manifestHash": "8121c0fae96c0fb0ccaf157128960a2c20224b7104dee4d992022e1814833ad1",
+    "manifestSignature": "pex6XnFPKpK/+mB/MDi+DSWpWcra0nGB0h2XdEMSoq/5T042dNODr++3I0jkYxjtX177YSYkdU4coUbR+A39AQ=="
+  },
+  "records": [
+    {
+      "sequence": 0,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_001",
+        "metadata": {
+          "amount": "10.5",
+          "merchant": "Merchant 1"
+        },
+        "timestamp": 1704067200000
+      },
+      "provenance": {
+        "hash": "efe96b16492d3049da9ed830f692096079216f734bf74c326ddb442ab8b82ee3",
+        "signature": "KRg8xFRjiZzUlgosbopBwGGYTXXzRX6/hjtldY56u+ntQHH8PGBv7tK/nCGV69v3yoyAcSx65Xeq6KH6so7GDw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": null
+      }
+    },
+    {
+      "sequence": 1,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_002",
+        "metadata": {
+          "amount": "21",
+          "merchant": "Merchant 2"
+        },
+        "timestamp": 1704153600000
+      },
+      "provenance": {
+        "hash": "0652e31f48dab76c14e0a0a9bd901732af8b2b9729025e0d00b0e35e57248e56",
+        "signature": "+p17Hh2wU8cGNnk/820HF8BpRU/vBmS4Y4CFIh6/bC67x6wZFFXW7sxv/q1q2aA+QtjcelGlIA4VHjdgMw5CDA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "efe96b16492d3049da9ed830f692096079216f734bf74c326ddb442ab8b82ee3"
+      }
+    },
+    {
+      "sequence": 2,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_003",
+        "metadata": {
+          "amount": "31.5",
+          "merchant": "Merchant 3"
+        },
+        "timestamp": 1704240000000
+      },
+      "provenance": {
+        "hash": "c0dde4f5acfaa9d346fb952633b787b0311ee4ae267ec324ab82a9df1ceaf0b1",
+        "signature": "yeX0WfsVVg85ENVT9P4BrCrexDK3HNgdETy5tbTb8Z5p7KUws8F5zgByTFxVA4F7pjvIlXx94YdXn18bkGThAg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "0652e31f48dab76c14e0a0a9bd901732af8b2b9729025e0d00b0e35e57248e56"
+      }
+    },
+    {
+      "sequence": 3,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_004",
+        "metadata": {
+          "amount": "42",
+          "merchant": "Merchant 4"
+        },
+        "timestamp": 1704326400000
+      },
+      "provenance": {
+        "hash": "55a4f5bec535a36ceea1b4e9cdaa9130f8ba88b710ad23f4e2998060693eb89c",
+        "signature": "KA914ntAwN1G1+EpTkNAdWLR/JqMgWaxFYVt17glApTdBSTKA1M4rDOY9PkL8seNec5iHoveIqNADsZv8SSmAA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "c0dde4f5acfaa9d346fb952633b787b0311ee4ae267ec324ab82a9df1ceaf0b1"
+      }
+    },
+    {
+      "sequence": 4,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_005",
+        "metadata": {
+          "amount": "52.5",
+          "merchant": "Merchant 5"
+        },
+        "timestamp": 1704412800000
+      },
+      "provenance": {
+        "hash": "5067f11054a9a080d7f4b6f5c10d311d803b074a4b452b987382d8a4a0c3819c",
+        "signature": "+9Do6H02zbi19COg29z9xR+vfZF1xGbgrOaB5vGf/jCvLcxwzuroZUYF3tDRKzqRbgoANd/AnvuHJqoxa5ZXCQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "55a4f5bec535a36ceea1b4e9cdaa9130f8ba88b710ad23f4e2998060693eb89c"
+      }
+    },
+    {
+      "sequence": 5,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_006",
+        "metadata": {
+          "amount": "63",
+          "merchant": "Merchant 6"
+        },
+        "timestamp": 1704499200000
+      },
+      "provenance": {
+        "hash": "c42313706e0647a37df5bc361563cb08bcc594a7d06470389a1fe3360892aae3",
+        "signature": "mYl1z3EQKr090mIRvt47jSAMFvGTs0lfhRaVOygCP9KagaM0XERODHKJKRjdkSkFYNYcYusdVAp9kKa3Ig2FBA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "5067f11054a9a080d7f4b6f5c10d311d803b074a4b452b987382d8a4a0c3819c"
+      }
+    },
+    {
+      "sequence": 6,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_007",
+        "metadata": {
+          "amount": "73.5",
+          "merchant": "Merchant 7"
+        },
+        "timestamp": 1704585600000
+      },
+      "provenance": {
+        "hash": "ad7a89fc6aa1e71472c9a3e92c85f5c2b906854a5ddacac790446caec1b50e5a",
+        "signature": "Cv1wfbUq4sAXHoEWyZ8J4pXqbgi1WJ7KQTg3yNRq9VKgEyIgcb9uq4F6k/gIdj4zj54NMYNi5ly8R21HnlgYAw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "c42313706e0647a37df5bc361563cb08bcc594a7d06470389a1fe3360892aae3"
+      }
+    },
+    {
+      "sequence": 7,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_008",
+        "metadata": {
+          "amount": "84",
+          "merchant": "Merchant 8"
+        },
+        "timestamp": 1704672000000
+      },
+      "provenance": {
+        "hash": "657ba6d81e9ca4cf1df26c44fea957c70fe47535d8db5f72a1e38d3390304fe5",
+        "signature": "bFk5ZylB2AC7DMp3L7YIAiMON21m8DK3rFWTdO/uarDny38rKmcnkVwNUasMB5TWlzE0STcXhI0rCX0GLXrSCA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "ad7a89fc6aa1e71472c9a3e92c85f5c2b906854a5ddacac790446caec1b50e5a"
+      }
+    },
+    {
+      "sequence": 8,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_009",
+        "metadata": {
+          "amount": "94.5",
+          "merchant": "Merchant 9"
+        },
+        "timestamp": 1704758400000
+      },
+      "provenance": {
+        "hash": "51e357a1284c3a60e9c93e54a64916e90235e1438c5cc0325c7baed395275e15",
+        "signature": "CwmwBXPqby2FiL6wcfZlFsUnuIvZqOwTgt3Yd35eC0Uq4XDEN3cctqeqfVOOK08DCic8HY1LL+pH59Ftd2aSBQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "657ba6d81e9ca4cf1df26c44fea957c70fe47535d8db5f72a1e38d3390304fe5"
+      }
+    },
+    {
+      "sequence": 9,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_010",
+        "metadata": {
+          "amount": "105",
+          "merchant": "Merchant 10"
+        },
+        "timestamp": 1704844800000
+      },
+      "provenance": {
+        "hash": "5cf3e7f54bd665bb50d58cd868ceecb5797efaa972caa3afcc36301015720998",
+        "signature": "D8+j4DGg2z6+Yv4zay3/Kod7Mus0zuerIifPJnKkwRlXdmuepSCUD4kevnMI6vsQnHT4YSh0WpWZ7uJ/BmIsDg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "51e357a1284c3a60e9c93e54a64916e90235e1438c5cc0325c7baed395275e15"
+      }
+    },
+    {
+      "sequence": 10,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_011",
+        "metadata": {
+          "amount": "115.5",
+          "merchant": "Merchant 11"
+        },
+        "timestamp": 1704931200000
+      },
+      "provenance": {
+        "hash": "b98e6e10517f641790c17f54496e4057b2456a51798d26abb66d68073756494f",
+        "signature": "YLIHHyYPJ0s1UyJwqHb45uXUZV+Bf47WJtT2biwWYG7pjvSUfOBWWms5RPCksfl1AuzMo8UBmebyRvIkIEDzCQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "5cf3e7f54bd665bb50d58cd868ceecb5797efaa972caa3afcc36301015720998"
+      }
+    },
+    {
+      "sequence": 11,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_012",
+        "metadata": {
+          "amount": "126",
+          "merchant": "Merchant 12"
+        },
+        "timestamp": 1705017600000
+      },
+      "provenance": {
+        "hash": "75516f46622706ce8922b02a828a5589da5371188da6f56e6cd2e692b36623a8",
+        "signature": "zDMypK2sjyCx3vzHfgMmq8xRBMHyRGxHMNMwvGrUv7vU+prEIChqpOlpmxxBXKehJIZzRfK5ODLDFiIXUbnOCQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "b98e6e10517f641790c17f54496e4057b2456a51798d26abb66d68073756494f"
+      }
+    },
+    {
+      "sequence": 12,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_013",
+        "metadata": {
+          "amount": "136.5",
+          "merchant": "Merchant 13"
+        },
+        "timestamp": 1705104000000
+      },
+      "provenance": {
+        "hash": "9b83593fd775ccbd3003d8963bb8854ff58b75a3994c833be63985d73fbbc73a",
+        "signature": "N0s4mCgI039krzFadcmsYh5ixjvdrCSwWj++LdIBuRQSXPX7qATpW3EsGZ2NLiOMYVuogFWApKaLJmn6bPzQAA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "75516f46622706ce8922b02a828a5589da5371188da6f56e6cd2e692b36623a8"
+      }
+    },
+    {
+      "sequence": 13,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_014",
+        "metadata": {
+          "amount": "147",
+          "merchant": "Merchant 14"
+        },
+        "timestamp": 1705190400000
+      },
+      "provenance": {
+        "hash": "8e8286f96298f505eab9769b2a64966f7b5e6782766d9f6bd7f7ac6187a1af95",
+        "signature": "ghItnaWDZB//9q/25vp8HgBqsiqj/1hgfeSB5h3w5WyL1023SRh4dl0QXkvSmZF7MC1Jh13MIwtrn85FD9GlBg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "9b83593fd775ccbd3003d8963bb8854ff58b75a3994c833be63985d73fbbc73a"
+      }
+    },
+    {
+      "sequence": 14,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_015",
+        "metadata": {
+          "amount": "157.5",
+          "merchant": "Merchant 15"
+        },
+        "timestamp": 1705276800000
+      },
+      "provenance": {
+        "hash": "66cd72d04821e4a389548de3f0ba3d0c0a843c4b52ac05d2b048b8125f33ad9c",
+        "signature": "+GBfNhHBuZkNqH4SiqxVQ04l8pz4ktTPRC6upp7acv4RIZflBMAzLtIoTM7refCUQVJrK7ZwVpp2cNKXRpgAAg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "8e8286f96298f505eab9769b2a64966f7b5e6782766d9f6bd7f7ac6187a1af95"
+      }
+    },
+    {
+      "sequence": 15,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_016",
+        "metadata": {
+          "amount": "168",
+          "merchant": "Merchant 16"
+        },
+        "timestamp": 1705363200000
+      },
+      "provenance": {
+        "hash": "c948e82f213a077d8e82fd00161968e8431e46f7f6b2a4e32472038b8bdba7ee",
+        "signature": "fAx+ULwqiXcUPiBJvkDdVErQOEByElI5kNelJzlwLzXsQMZ4+8kCcPdnw/frjpnEEWhy9/DoD3Wa9YDYGWfdCQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "66cd72d04821e4a389548de3f0ba3d0c0a843c4b52ac05d2b048b8125f33ad9c"
+      }
+    },
+    {
+      "sequence": 16,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_017",
+        "metadata": {
+          "amount": "178.5",
+          "merchant": "Merchant 17"
+        },
+        "timestamp": 1705449600000
+      },
+      "provenance": {
+        "hash": "466363e4faa3fe3ba5d3e63313379c0e2b28cf1cdad6b14da788f42b47003920",
+        "signature": "OPL45tDsfreAzezbEpQokBotQi+jLEk7SyxXW6rr1pfklHvnXvyR3rRLzvxlRHaTtjpVQ6gRBrZrGm7R6VsADg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "c948e82f213a077d8e82fd00161968e8431e46f7f6b2a4e32472038b8bdba7ee"
+      }
+    },
+    {
+      "sequence": 17,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_018",
+        "metadata": {
+          "amount": "189",
+          "merchant": "Merchant 18"
+        },
+        "timestamp": 1705536000000
+      },
+      "provenance": {
+        "hash": "692be580b4483a0c460fab0133ec13866e6d1c5a03cd5d61f903c6aec746cba4",
+        "signature": "18QDYds218lGjB+ksBEDZEyTRPJwOjeNYTo0kXpx1Bv7bquPiPYEl6Fe1Mh5N33Gb79Ozb3ooAjIFEnSVAYbAQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "466363e4faa3fe3ba5d3e63313379c0e2b28cf1cdad6b14da788f42b47003920"
+      }
+    },
+    {
+      "sequence": 18,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_019",
+        "metadata": {
+          "amount": "199.5",
+          "merchant": "Merchant 19"
+        },
+        "timestamp": 1705622400000
+      },
+      "provenance": {
+        "hash": "f88fb9a9b0435ca3c5a077d688b06222a09b578e9b32d374644cea3ad0798e8a",
+        "signature": "jhaGkKfe5FWnQTjfTpuEY6RLT91tcbm+lV5Jtxm8914u44+uxuiLgdeNjtt8vZGHJoi+ipW3utPhlFb/KzoQBw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "692be580b4483a0c460fab0133ec13866e6d1c5a03cd5d61f903c6aec746cba4"
+      }
+    },
+    {
+      "sequence": 19,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_020",
+        "metadata": {
+          "amount": "210",
+          "merchant": "Merchant 20"
+        },
+        "timestamp": 1705708800000
+      },
+      "provenance": {
+        "hash": "e9ac59cf17a7b7f22bf79c9f8e82e1a658e120e3acc336325489ccd04b9e634a",
+        "signature": "zYbPLHSNVy4fSQMDs9NmoMLQKE4DRVYwHjnGOVUSKahLgSUC/thHnEBkSbwXLR0PlfMZoX+dyg/1JPipq+YVDA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "f88fb9a9b0435ca3c5a077d688b06222a09b578e9b32d374644cea3ad0798e8a"
+      }
+    },
+    {
+      "sequence": 20,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_021",
+        "metadata": {
+          "amount": "220.5",
+          "merchant": "Merchant 21"
+        },
+        "timestamp": 1705795200000
+      },
+      "provenance": {
+        "hash": "9955f526c04e6d63d2cc6ccfddc3014e5c3ea056df8827bf62091c3331954292",
+        "signature": "YdZk3DcMQe0JiXCj3E0uxIn7pfF5j1A+veS/YW9bkW/cbVsBll/MOQAeTwa5bB7V4yi18Xy3+aNpcqS51hktBA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "e9ac59cf17a7b7f22bf79c9f8e82e1a658e120e3acc336325489ccd04b9e634a"
+      }
+    },
+    {
+      "sequence": 21,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_022",
+        "metadata": {
+          "amount": "231",
+          "merchant": "Merchant 22"
+        },
+        "timestamp": 1705881600000
+      },
+      "provenance": {
+        "hash": "c450aefeccc0143c539836405a8e9706d3592d96a723e89bd02f6bce3e4f876c",
+        "signature": "eK8vEu+rTeFn/ALulnSGc7kXW2Rb1s3IXDBNJw2+5LHNTpPK+Lg3aM/Q9hG8iybfFosthyl/Qlo6evfzNsBYBg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "9955f526c04e6d63d2cc6ccfddc3014e5c3ea056df8827bf62091c3331954292"
+      }
+    },
+    {
+      "sequence": 22,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_023",
+        "metadata": {
+          "amount": "241.5",
+          "merchant": "Merchant 23"
+        },
+        "timestamp": 1705968000000
+      },
+      "provenance": {
+        "hash": "7a19d15f25144633e60d92aa9238cda18da8708580218b8cfd1fb2f5741a8427",
+        "signature": "rJrunxyO0VQC7zm32ie6p/VplxnFAwS7FVp1+z2qF83fc43GFHZuw2cbH4wgLk1XylrFN5lctj1+8R9/UuURDg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "c450aefeccc0143c539836405a8e9706d3592d96a723e89bd02f6bce3e4f876c"
+      }
+    },
+    {
+      "sequence": 23,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_024",
+        "metadata": {
+          "amount": "252",
+          "merchant": "Merchant 24"
+        },
+        "timestamp": 1706054400000
+      },
+      "provenance": {
+        "hash": "e1fa920e31dbb4caec8891a98bc5887fae3fe55919253bd25b2649f64a4a1b5d",
+        "signature": "Y9x9brcr2KbkRdUGgZIIUxc2Q4BfEcvhIrfbjuyOjpQJtWbC2R/9TxIOCU9QRbdXl9if5LMXWTDO0cC8wV3nCg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "7a19d15f25144633e60d92aa9238cda18da8708580218b8cfd1fb2f5741a8427"
+      }
+    },
+    {
+      "sequence": 24,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_025",
+        "metadata": {
+          "amount": "262.5",
+          "merchant": "Merchant 25"
+        },
+        "timestamp": 1706140800000
+      },
+      "provenance": {
+        "hash": "de2605e929b72ccddaf22d4c69057a0d8e8684ce6f2756be9fc7cda01f10e1c8",
+        "signature": "NewaPm+kJw0lBhwgGFgoisCtUXmlLwvsCd1MiM8k/uWpPAprSCg7I7nxmGG5SpgbsU7nASyKtCYMnta8UNDZAQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "e1fa920e31dbb4caec8891a98bc5887fae3fe55919253bd25b2649f64a4a1b5d"
+      }
+    },
+    {
+      "sequence": 25,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_026",
+        "metadata": {
+          "amount": "273",
+          "merchant": "Merchant 26"
+        },
+        "timestamp": 1706227200000
+      },
+      "provenance": {
+        "hash": "f4bc4bf9c6fde93a03205457a9773dbc23696a7f86ab6460dc291b59d75416fe",
+        "signature": "ALH1RhEaCFSyyAkdp6/zB5+50m0wUA8VBxZo5qz7bPi8lgodDIVfnWsNiOH7CdAl0nZEz5Ek2Y+NiI9y/dUxBA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "de2605e929b72ccddaf22d4c69057a0d8e8684ce6f2756be9fc7cda01f10e1c8"
+      }
+    },
+    {
+      "sequence": 26,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_027",
+        "metadata": {
+          "amount": "283.5",
+          "merchant": "Merchant 27"
+        },
+        "timestamp": 1706313600000
+      },
+      "provenance": {
+        "hash": "56731e9cef06e01bd76fcafc71b943f7e66fbd10a5d24f6617e4e4ed64b1f009",
+        "signature": "PogEb8gCC1So90QBd3RGzXlThcbWbZ18H/O5G2oT4NRtqKoWAB8AJLvuj+AQA47y+WPWJm2GNOTGogDhAcVmAg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "f4bc4bf9c6fde93a03205457a9773dbc23696a7f86ab6460dc291b59d75416fe"
+      }
+    },
+    {
+      "sequence": 27,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_028",
+        "metadata": {
+          "amount": "294",
+          "merchant": "Merchant 28"
+        },
+        "timestamp": 1706400000000
+      },
+      "provenance": {
+        "hash": "43df00d6721285811dbd5024ace9d42bce68ef8267883d5fd57224baeec11c61",
+        "signature": "g+/BIpWqDNM3f7nXlWV1ip8xAp/To0/qsEYVUEHflvjoOkgBV9n4coq/jPsS4QFOnKvsm1ruJ+61TgNCn1puAQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "56731e9cef06e01bd76fcafc71b943f7e66fbd10a5d24f6617e4e4ed64b1f009"
+      }
+    },
+    {
+      "sequence": 28,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_029",
+        "metadata": {
+          "amount": "304.5",
+          "merchant": "Merchant 29"
+        },
+        "timestamp": 1706486400000
+      },
+      "provenance": {
+        "hash": "eedf6065f426a770227118711b7dff2c05b7646c2c0fe7e0bce1ce74bc5fa1ac",
+        "signature": "L5LPxXb/ZIdFxeU7RdK7lElz1dE9wh/oF0Tsc36nEdKenzVbsf0sD8SLu9On/KYxHcb/bvUzB0gWcFOmwdybCA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "43df00d6721285811dbd5024ace9d42bce68ef8267883d5fd57224baeec11c61"
+      }
+    },
+    {
+      "sequence": 29,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_030",
+        "metadata": {
+          "amount": "315",
+          "merchant": "Merchant 30"
+        },
+        "timestamp": 1706572800000
+      },
+      "provenance": {
+        "hash": "fcef57134315929cd529734300dbc52296c808c461def66e0062e3a6db31840c",
+        "signature": "rhHS7Ixe9yOJZiCVvn+X3KnFu6vFsXDuhXB+KEuWUNjCEnSxNVGXNa4s+Rx+fOkGpj9B0TidShtzvGaNwNF+Cg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "eedf6065f426a770227118711b7dff2c05b7646c2c0fe7e0bce1ce74bc5fa1ac"
+      }
+    },
+    {
+      "sequence": 30,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_031",
+        "metadata": {
+          "amount": "325.5",
+          "merchant": "Merchant 31"
+        },
+        "timestamp": 1706659200000
+      },
+      "provenance": {
+        "hash": "51468e34ce4d4f0ed2a7c10c31adf012d3e8575fe7ee8f28aa6d8ba5e4039137",
+        "signature": "32DPQdNFr05xE+4tBfldsWgvdBP18sJ8oBdvUtKKxZFPPEotyxROLAiSzhhTUszsIbI1WNSeZSmkV+zjBDwnDw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "fcef57134315929cd529734300dbc52296c808c461def66e0062e3a6db31840c"
+      }
+    },
+    {
+      "sequence": 31,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_032",
+        "metadata": {
+          "amount": "336",
+          "merchant": "Merchant 32"
+        },
+        "timestamp": 1706745600000
+      },
+      "provenance": {
+        "hash": "0f52359512059265c1b258112e98c908a4bb028d53e10afd77c51c18d0f49028",
+        "signature": "E+5XFY2Ivdh0bA8Z1sziWWSKcKl+QJgkKlvCYPWX8x/ze/cg5zBxjZb2QZ2kgRZlP3tMn/+UTjJWx0XXD/b+Bg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "51468e34ce4d4f0ed2a7c10c31adf012d3e8575fe7ee8f28aa6d8ba5e4039137"
+      }
+    },
+    {
+      "sequence": 32,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_033",
+        "metadata": {
+          "amount": "346.5",
+          "merchant": "Merchant 33"
+        },
+        "timestamp": 1706832000000
+      },
+      "provenance": {
+        "hash": "a6b6dbf4121898888886e58ab6713dc3541568c71167c63a9e95187467f59b4b",
+        "signature": "ysD5i/olnJJtq+NBNqsBXrNTCVSgFtDAwv9BAid1/F+c6DW0h+VnY6vlOkY/KXl/baRQVVlimDMpq1wu6RGqCg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "0f52359512059265c1b258112e98c908a4bb028d53e10afd77c51c18d0f49028"
+      }
+    },
+    {
+      "sequence": 33,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_034",
+        "metadata": {
+          "amount": "357",
+          "merchant": "Merchant 34"
+        },
+        "timestamp": 1706918400000
+      },
+      "provenance": {
+        "hash": "ed99b7a71a28c1a7bd5f6017978dd9fa9f3f309a3e8926cb17008a0cb9bce6da",
+        "signature": "4taOcvH99rORLuuvxOK3oa9FOz7W3Qs11SKttdekdyn/wD6JJ5ybDl4onQbieCOsYGk3plBHmRKFTs0qlEbYBw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "a6b6dbf4121898888886e58ab6713dc3541568c71167c63a9e95187467f59b4b"
+      }
+    },
+    {
+      "sequence": 34,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_035",
+        "metadata": {
+          "amount": "367.5",
+          "merchant": "Merchant 35"
+        },
+        "timestamp": 1707004800000
+      },
+      "provenance": {
+        "hash": "322676ea922737d239f2ee364b99d21cfc54ff09cd6ba8df051bd3f34e8b4292",
+        "signature": "ZDKiwwzvQvKFaRbAGqdGe5DA8SGMXqPKD8pg5qlEVCWQGlyx37phDpZekXJ0F0weAFCoY/yDugTUotxpzkb/Bg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "ed99b7a71a28c1a7bd5f6017978dd9fa9f3f309a3e8926cb17008a0cb9bce6da"
+      }
+    },
+    {
+      "sequence": 35,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_036",
+        "metadata": {
+          "amount": "378",
+          "merchant": "Merchant 36"
+        },
+        "timestamp": 1707091200000
+      },
+      "provenance": {
+        "hash": "a0e894fea048893253c9a2d9dfa4cda8615564be2d0a26e54cc66482396eb985",
+        "signature": "JeFnKT0c5YwIBrnoIEfvYkznudammDw4e8ui5qK4bX+kBEpFsNTV7zsbGJDprtVgNqLs9MasnBIKZuagOfgFDg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "322676ea922737d239f2ee364b99d21cfc54ff09cd6ba8df051bd3f34e8b4292"
+      }
+    },
+    {
+      "sequence": 36,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_037",
+        "metadata": {
+          "amount": "388.5",
+          "merchant": "Merchant 37"
+        },
+        "timestamp": 1707177600000
+      },
+      "provenance": {
+        "hash": "cbf85766c475a8291070ec1b8c432d7e7b74672ef12480f291fa6ae1e7c1a844",
+        "signature": "GNkNdm6wX4lRCujjUb/tqxCorJ/JXs2HaFqO0PZr6Stm1dO3Sg7TqnF/3IKzEtrffY2y3NxEmPE5LBUPj63GBg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "a0e894fea048893253c9a2d9dfa4cda8615564be2d0a26e54cc66482396eb985"
+      }
+    },
+    {
+      "sequence": 37,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_038",
+        "metadata": {
+          "amount": "399",
+          "merchant": "Merchant 38"
+        },
+        "timestamp": 1707264000000
+      },
+      "provenance": {
+        "hash": "cb26ca789c4192ee73d467559dd7687eee8ed07bec1143dba4ef344f1fbe2d2b",
+        "signature": "47+P8nzIXMFifKfMyNAKaFZfKCM9YMxXIx4f4Zojo8Fz4ILaXlnL5TixnRd/mHPoAT1YqPiQD3u9d1LPF729Dw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "cbf85766c475a8291070ec1b8c432d7e7b74672ef12480f291fa6ae1e7c1a844"
+      }
+    },
+    {
+      "sequence": 38,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_039",
+        "metadata": {
+          "amount": "409.5",
+          "merchant": "Merchant 39"
+        },
+        "timestamp": 1707350400000
+      },
+      "provenance": {
+        "hash": "b84bb0bad4fb2dc19e3db705f3ea4ffa56dc6a0a222e442296c369ea031f7613",
+        "signature": "+J9A/sOvD0JoDKzGW6RRWX1CYDM4AuT/gdAaaHxNQG/WmKEItH0DvaOGyVe63rFL/oyLcqehkThI5NayYpjlCg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "cb26ca789c4192ee73d467559dd7687eee8ed07bec1143dba4ef344f1fbe2d2b"
+      }
+    },
+    {
+      "sequence": 39,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_040",
+        "metadata": {
+          "amount": "420",
+          "merchant": "Merchant 40"
+        },
+        "timestamp": 1707436800000
+      },
+      "provenance": {
+        "hash": "71d7acc10697b10bfb08dd023ae13e3d43104db2d0847709bb14ac44bc66ffe4",
+        "signature": "0raSNkKKUlUmsVF6I0pFCYX6mR75z2msFwfDEk5YyDIL+KcCsop/hveH4dqF6WvkvM8ZSBOwesrzN/EO/mrDBQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "b84bb0bad4fb2dc19e3db705f3ea4ffa56dc6a0a222e442296c369ea031f7613"
+      }
+    },
+    {
+      "sequence": 40,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_041",
+        "metadata": {
+          "amount": "430.5",
+          "merchant": "Merchant 41"
+        },
+        "timestamp": 1707523200000
+      },
+      "provenance": {
+        "hash": "91a5716183e2ac74a6ece1f0a55bdbbbe457f0ded77764d505653e547b6e2058",
+        "signature": "o1tLeC7GcQgiPblp0/G9pjfSpi+eKnBBGGlAWtReIXjTjLgHVICTIRbr/J75oUnGtxSGoN2ZSE8F0WlDF3nGDA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "71d7acc10697b10bfb08dd023ae13e3d43104db2d0847709bb14ac44bc66ffe4"
+      }
+    },
+    {
+      "sequence": 41,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_042",
+        "metadata": {
+          "amount": "441",
+          "merchant": "Merchant 42"
+        },
+        "timestamp": 1707609600000
+      },
+      "provenance": {
+        "hash": "5912ba29796a9e5dd03f9a4e4433c73fa804330b4f6e4a2537d24d3ed564d1f2",
+        "signature": "TF35pe7deFPeqBJxJYx4/Kddqt76eZwcG7KjvzoRMvdr3nFFeR8VaQuWTXSLgRftmqAdTYqXa+0BVEcSH4AGBQ==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "91a5716183e2ac74a6ece1f0a55bdbbbe457f0ded77764d505653e547b6e2058"
+      }
+    },
+    {
+      "sequence": 42,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_043",
+        "metadata": {
+          "amount": "451.5",
+          "merchant": "Merchant 43"
+        },
+        "timestamp": 1707696000000
+      },
+      "provenance": {
+        "hash": "8ad248c7404f8986a69c55ac0031d268642f422f7ea20392d776276b144d7d53",
+        "signature": "k8axTAMsJpeienzy8Yo/hY/iwqKXy5r5v7Da7zoVcR4fuJJVeOyPX4pzesrdCDLyZ61qYN/4NvMgPeMERNk0CA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "5912ba29796a9e5dd03f9a4e4433c73fa804330b4f6e4a2537d24d3ed564d1f2"
+      }
+    },
+    {
+      "sequence": 43,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_044",
+        "metadata": {
+          "amount": "462",
+          "merchant": "Merchant 44"
+        },
+        "timestamp": 1707782400000
+      },
+      "provenance": {
+        "hash": "96e126301f5dfaa2055d863df6f2cf2cc4d373a26f82ac6275eabaa1f55944f8",
+        "signature": "+oxuhWhBYJFS11x1IurGZVraEPdGV7YSyGWa6brnU4+mUpSFuDbcBPFYjZtQKjJt8RkrQjrt8oAhTp5+ZAJdCA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "8ad248c7404f8986a69c55ac0031d268642f422f7ea20392d776276b144d7d53"
+      }
+    },
+    {
+      "sequence": 44,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "deleted_expense",
+        "targetType": "expense",
+        "targetId": "exp_045",
+        "metadata": {
+          "amount": "472.5",
+          "merchant": "Merchant 45"
+        },
+        "timestamp": 1707868800000
+      },
+      "provenance": {
+        "hash": "dd1985de830ae66c07267aba00c5944cd39e7eb1ad13288300f8fea706073deb",
+        "signature": "zUhCMFjv4JBrVI+Pv1hM/FqHmFJjfGsXLVeh6C6hTl7XT94Mv8DWuFZxmfMz1R9ljTRqtau5d5kULVq35H27Dw==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "96e126301f5dfaa2055d863df6f2cf2cc4d373a26f82ac6275eabaa1f55944f8"
+      }
+    },
+    {
+      "sequence": 45,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Bob",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_046",
+        "metadata": {
+          "amount": "483",
+          "merchant": "Merchant 46"
+        },
+        "timestamp": 1707955200000
+      },
+      "provenance": {
+        "hash": "767d461e9ffefc385f4988b41f9a4ef9557d1332d3d70836baf0c1b7854dec95",
+        "signature": "FtDai5lq9+mqQU6dtwT5y0B0vMuRcCiEF/zIYRFc0AJnoYnXCxJ4oWJq4mAKUFj7HchuradtoIgAdm0sc9r3AA==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "dd1985de830ae66c07267aba00c5944cd39e7eb1ad13288300f8fea706073deb"
+      }
+    },
+    {
+      "sequence": 46,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "approved_expense",
+        "targetType": "expense",
+        "targetId": "exp_047",
+        "metadata": {
+          "amount": "493.5",
+          "merchant": "Merchant 47"
+        },
+        "timestamp": 1708041600000
+      },
+      "provenance": {
+        "hash": "44875d2bdb6d7088ff503a70bf40482b01b7f2906d9bf2b341816686be93115c",
+        "signature": "rRTGwVX00ckrSEeTJFJZUa5+9UjE9DZPRA+tQOhoZ3Cb0mUeGDhxDPZdurdEUkOIA6cQbuHEUnmdCLN9UG2mAg==",
+        "publicKey": "eTBpL1gW2cmxI3xI1BkAocmKKhIYdzhkWV/8zWPYMgM=",
+        "prevHash": "767d461e9ffefc385f4988b41f9a4ef9557d1332d3d70836baf0c1b7854dec95"
+      }
+    }
+  ]
+}

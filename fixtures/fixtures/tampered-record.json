@@ -1,0 +1,43 @@
+{
+  "manifest": {
+    "version": "parentsplit-provenance-v1",
+    "workspaceId": "DEMO01",
+    "dateRange": {
+      "from": "2026-05-01",
+      "to": "2026-05-01"
+    },
+    "recordCount": 1,
+    "hashChain": [
+      "82128f00204732f999344df68cf51758ad66b1e5192aeecb0b76a7665dcc4ef2"
+    ],
+    "exportNonce": "203162423eebc01b9cf515b3c1f119701324ed0da04b1ff0",
+    "exportedAt": "2026-05-10T14:40:04.788Z",
+    "signedAt": "2026-05-10T14:40:04.788Z",
+    "manifestPublicKey": "Zej11l9UZvHxZJZP37anYJUE3urUhpR5STurzvXY18o=",
+    "manifestHash": "caccb4391d49aa6344ee3817e58852f3725c20002b1ef3fa70b7b37da4fda6f0",
+    "manifestSignature": "kIXsIMNcRMTG0bBk4tMUA9+8xnx4kGlMtqLIujwZwxtY7PYm8gpOuLN3MrdeJer4jKi+mAydRxBOoy9TK4cGBg=="
+  },
+  "records": [
+    {
+      "sequence": 0,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_001",
+        "metadata": {
+          "amount": "99.99",
+          "merchant": "Target"
+        },
+        "timestamp": 1715155200000
+      },
+      "provenance": {
+        "hash": "82128f00204732f999344df68cf51758ad66b1e5192aeecb0b76a7665dcc4ef2",
+        "signature": "yIFVZIy8xne64js/zC27wfB/3T3dCSzYUykKSPtmi1Tv2S2UwWedWYfzFQOMzkvX9NM3asePHqSZ9mXgzKJXCA==",
+        "publicKey": "pypslyVeCVCnphDI1mpIg+CjbuNw3QtVVJ7MfEjXkjM=",
+        "prevHash": null
+      }
+    }
+  ]
+}

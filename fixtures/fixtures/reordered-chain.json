@@ -1,0 +1,126 @@
+{
+  "manifest": {
+    "version": "parentsplit-provenance-v1",
+    "workspaceId": "DEMO01",
+    "dateRange": {
+      "from": "2024-01-01",
+      "to": "2024-01-05"
+    },
+    "recordCount": 5,
+    "hashChain": [
+      "e035406bd884899af662ba76442d275f0e8871ccf944752d42fbeb30b3fbdba3",
+      "72cbf3acd2a793014cc68949ee97b6e373eacd61bafd3a52c73091e44ec61cf9",
+      "64e93fa38684fefbf71bbe241658b66641011d3113af7f7c120a940c7f598082",
+      "0e6aff323fd1752dea0dd61236486fb7f92d13d6d1e9d170b63e50f13f7329a9",
+      "f6b6d18a23d69d76187d8404a17bf4388e6f885ddd9ddad14b3a853471aa5663"
+    ],
+    "exportNonce": "dfc7f52d768ee3481c3f34892a35fa6ad0e00de1d6eef859",
+    "exportedAt": "2026-05-10T14:40:04.791Z",
+    "signedAt": "2026-05-10T14:40:04.791Z",
+    "manifestPublicKey": "fGOyrwJTkX1BxUBQQx3QH0LsrG1A//BMREGvyKUBZCU=",
+    "manifestHash": "5694cffa04d12071a27b3d1edcf8e2913d21e09087d82feaaf91a49af3730ff2",
+    "manifestSignature": "PArkeHIemxkC21giwp0L7u85ttZxDeBa3NANIjwaGZmHx+WUXjWUbE0vEZ2cR06pnvI3NsEl6IkYMZmE/yoBAw=="
+  },
+  "records": [
+    {
+      "sequence": 0,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_001",
+        "metadata": {
+          "amount": "10"
+        },
+        "timestamp": 1704067200000
+      },
+      "provenance": {
+        "hash": "e035406bd884899af662ba76442d275f0e8871ccf944752d42fbeb30b3fbdba3",
+        "signature": "qwNdH9grByeBU1ZtkHcNI26vv/SWrMrE7WkBiYsHnTPUMYDUxe/2K3ldzXc7XcZ56vARawbKwnspM0TqFu06DQ==",
+        "publicKey": "Rq/DIBa9jOCrWBS/PU61W+xN2PMBf95RUtnVjQ+h8gQ=",
+        "prevHash": null
+      }
+    },
+    {
+      "sequence": 1,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_003",
+        "metadata": {
+          "amount": "30"
+        },
+        "timestamp": 1704240000000
+      },
+      "provenance": {
+        "hash": "72cbf3acd2a793014cc68949ee97b6e373eacd61bafd3a52c73091e44ec61cf9",
+        "signature": "AMQObkFslHh2bjjYW32IUxTkm9fDnscsPqFWc/Z2xeczitdG37nk0sBkWQe0TM//BmO7HTe8Secz4dAwod4IBQ==",
+        "publicKey": "Rq/DIBa9jOCrWBS/PU61W+xN2PMBf95RUtnVjQ+h8gQ=",
+        "prevHash": "64e93fa38684fefbf71bbe241658b66641011d3113af7f7c120a940c7f598082"
+      }
+    },
+    {
+      "sequence": 2,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_002",
+        "metadata": {
+          "amount": "20"
+        },
+        "timestamp": 1704153600000
+      },
+      "provenance": {
+        "hash": "64e93fa38684fefbf71bbe241658b66641011d3113af7f7c120a940c7f598082",
+        "signature": "G3xv3X540aGX/6d8apENVvXgZgalv7AVJSfwfRBx8xREXrVETC4Yyoi+aSpTrWdoMeS3wS7D90UQ1If5tmOhAg==",
+        "publicKey": "Rq/DIBa9jOCrWBS/PU61W+xN2PMBf95RUtnVjQ+h8gQ=",
+        "prevHash": "e035406bd884899af662ba76442d275f0e8871ccf944752d42fbeb30b3fbdba3"
+      }
+    },
+    {
+      "sequence": 3,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_004",
+        "metadata": {
+          "amount": "40"
+        },
+        "timestamp": 1704326400000
+      },
+      "provenance": {
+        "hash": "0e6aff323fd1752dea0dd61236486fb7f92d13d6d1e9d170b63e50f13f7329a9",
+        "signature": "fXU02sakpnCzRDGiNOgzYSomaJ1ty0jDwLbua1krdiEL5TUdbu8xFCrPzEaBEGEyynCROD79W8vmsCEHdpvGBA==",
+        "publicKey": "Rq/DIBa9jOCrWBS/PU61W+xN2PMBf95RUtnVjQ+h8gQ=",
+        "prevHash": "72cbf3acd2a793014cc68949ee97b6e373eacd61bafd3a52c73091e44ec61cf9"
+      }
+    },
+    {
+      "sequence": 4,
+      "activity": {
+        "workspaceId": "DEMO01",
+        "actorName": "Alice",
+        "action": "created_expense",
+        "targetType": "expense",
+        "targetId": "exp_005",
+        "metadata": {
+          "amount": "50"
+        },
+        "timestamp": 1704412800000
+      },
+      "provenance": {
+        "hash": "f6b6d18a23d69d76187d8404a17bf4388e6f885ddd9ddad14b3a853471aa5663",
+        "signature": "T7fMKM8Yh8d4aw7lfY9rjwgHrjXEu0Yln08rE8T8rBb2hmuMe7HPkyTKQ+camd6Uzzjm26M6S/gk5+9ikhyJBA==",
+        "publicKey": "Rq/DIBa9jOCrWBS/PU61W+xN2PMBf95RUtnVjQ+h8gQ=",
+        "prevHash": "0e6aff323fd1752dea0dd61236486fb7f92d13d6d1e9d170b63e50f13f7329a9"
+      }
+    }
+  ]
+}

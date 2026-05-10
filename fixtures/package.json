@@ -1,0 +1,14 @@
+{
+  "name": "parentsplit-verify-fixtures",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Test fixtures for parentsplit-verify",
+  "scripts": {
+    "generate": "bun run generate.ts"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^2.2.3",
+    "@noble/hashes": "^1.7.1",
+    "fast-json-stable-stringify": "^2.1.0"
+  }
+}

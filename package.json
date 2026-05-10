@@ -1,0 +1,52 @@
+{
+  "name": "parentsplit-verify",
+  "version": "1.0.0",
+  "description": "Standalone offline verifier for ParentSplit cryptographic court exports",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leap21llc/parentsplit-verify.git"
+  },
+  "keywords": [
+    "parentsplit",
+    "provenance",
+    "ed25519",
+    "rfc3161",
+    "verifier",
+    "court-export"
+  ],
+  "bin": {
+    "parentsplit-verify": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src/freetsa-root.pem",
+    "SPEC.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/cli.ts src/index.ts --format cjs --dts --clean --out-dir dist && cp src/freetsa-root.pem dist/",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@noble/ed25519": "^2.2.3",
+    "@noble/hashes": "^1.7.1",
+    "fast-json-stable-stringify": "^2.1.0",
+    "node-forge": "^1.3.1",
+    "picocolors": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/node-forge": "^1.3.11",
+    "tsup": "^8.4.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
